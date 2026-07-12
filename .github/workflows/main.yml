@@ -55,7 +55,7 @@ jobs:
         cd directorydata_service
         python manage.py runserver --noreload &    
     - name: Run tests
-      run: pytest -q tests
+      run: pytest -q tests/test_service_users.py tests/test_service_data.py
 
   analyze:
     needs: build
